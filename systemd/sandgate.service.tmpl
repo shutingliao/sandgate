@@ -1,0 +1,14 @@
+[Unit]
+Description=sandgate file-queue command execution and audit daemon
+After=default.target
+
+[Service]
+Type=simple
+ExecStart={{PYTHON_BIN}} {{BIN_PATH}}
+Environment=PATH=/usr/local/bin:/usr/bin:/bin:/usr/sbin:/sbin
+Environment=SANDGATE_DIR={{SANDGATE_DIR}}
+Restart=always
+RestartSec=2
+
+[Install]
+WantedBy=default.target
