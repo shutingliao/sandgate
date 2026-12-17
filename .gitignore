@@ -5,3 +5,5 @@ __pycache__/
 queue/
 results/
 audit/
+assets/
+qc/
