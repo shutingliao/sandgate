@@ -1,9 +1,24 @@
+# Ignore everything by default (agent scratch files, runtime dirs, etc.)
+*
+
+# Tracked repo files & directories
+!.gitignore
+!LICENSE
+!README.md
+!sandgate.py
+!launchd/
+!launchd/**
+!prompts/
+!prompts/**
+!scripts/
+!scripts/**
+!systemd/
+!systemd/**
+!tests/
+!tests/**
+
+# Still ignore common junk inside allowlisted dirs
 __pycache__/
 *.py[cod]
 .DS_Store
 *.tmp
-queue/
-results/
-audit/
-assets/
-qc/
